@@ -1,0 +1,324 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Yoga</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+<nav class="navbar navbar-dark navbar-expand-lg bg-black shadow-lg fixed-top py-3">
+    <div class="container">
+
+        <!-- BRAND -->
+        <a class="navbar-brand fw-bold" href="#">
+            <span style="color: #ffffff;">Yoo</span><span style="color: #b30000;">Dev</span>
+        </a>
+
+        <!-- TOGGLER -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENU -->
+        <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+            <ul class="navbar-nav gap-3">
+
+                <li class="nav-item">
+                    <a class="nav-link nav-hover" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-hover" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-hover" href="#certification">Certification</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-hover" href="#projects">Project</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link nav-hover" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<!-- HERO -->
+<section id="home" class="hero d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- KIRI -->
+      <div class="col-md-6">
+        <div class="text-start text-white hero-text">
+
+          <h3 class="hi-text">Hi, I'm <span class="name">Yoga</span></h3>
+
+          <h1 class="typed-text">
+            <span id="typewriter"></span>
+            <span class="cursor">|</span>
+          </h1>
+
+          <p class="subtitle">I create modern and interactive websites</p>
+
+         <a href="assets/cv-yoga.pdf" download class="btn-cv-box">
+     Download CV
+</a>
+        </div>
+      </div>
+
+      <!-- KANAN FOTO -->
+      <div class="col-md-6 d-flex justify-content-center">
+          <div class="photo-wrap">
+
+              <img src="assets/image/steam.jpg"
+                  alt="Foto Yoga"
+                  class="profile-photo">
+
+              <div id="bubblesContainer" class="bubbles-container"></div>
+
+          </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 🔥 PEMBATAS GLOW PUTIH -->
+<div class="glow-divider"></div>
+
+
+<!-- ABOUT -->
+<section id="about" class="about-section">
+
+    <div class="container">
+
+        <!-- JUDUL DI TENGAH ANTARA KIRI & KANAN -->
+        <div class="row">
+            <div class="col-12">
+                <h2 class="about-title text-center">About Me</h2>
+            </div>
+        </div>
+
+        <div class="row align-items-center mt-4">
+
+            <!-- KIRI -->
+            <div class="col-md-6 text-white">
+                <p class="about-name fw-bold fs-3">Yoga Wahyu Pratama</p>
+
+                <p class="about-desc">
+                    I am a frontend web developer specializing in creating modern,
+                    responsive, and visually clean websites with a strong focus on
+                    user experience and performance.
+                </p>
+            </div>
+
+            <!-- KANAN -->
+            <!-- KANAN -->
+<div class="col-md-6">
+    <h3 class="skills-title">Skills & Technologies</h3>
+
+    <div class="tech-grid modern-tech">
+        <div class="tech-item html">HTML</div>
+        <div class="tech-item css">CSS</div>
+        <div class="tech-item js">JavaScript</div>
+        <div class="tech-item bs">Bootstrap</div>
+        <div class="tech-item react">React</div>
+        <div class="tech-item laravel">Laravel</div>
+        <div class="tech-item php">PHP</div>
+    </div>
+</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- CERTIFICATIONS -->
+<section id="certification" class="cert-premium-section">
+    <div class="container h-100 d-flex align-items-center">
+
+        <div class="row w-100 align-items-center position-relative">
+
+            <!-- TITLE (absolute center) -->
+            <h2 class="cert-premium-title text-center position-absolute top-0 start-50 translate-middle-x">
+                Certifications
+            </h2>
+
+            <!-- LEFT: STACK -->
+            <div class="col-md-7 d-flex flex-column justify-content-center align-items-center mt-5 pt-4">
+
+                <div class="stack-carousel" id="stackCarousel"></div>
+
+                <!-- SWIPE HINT -->
+                <p class="swipe-hint text-center mt-3">
+                    Swipe to see more →
+                </p>
+
+            </div>
+
+            <!-- RIGHT: TEXT -->
+            <div class="col-md-5 text-white mt-5 pt-4">
+                <h3 id="certTitle" class="cert-item-title">Loading...</h3>
+                <p id="certDesc" class="cert-item-desc">Loading...</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- PROJECTS -->
+<!-- PROJECTS -->
+<section id="projects" class="xproj-section">
+    <h2 class="xproj-title">My Projects</h2>
+
+    <div class="xproj-slider">
+        <div class="xproj-track"></div>
+    </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div id="xproj-modal" class="xproj-modal">
+  <div class="xproj-modal-content">
+    
+    <span id="xproj-close" class="xproj-close">&times;</span>
+
+    <!-- MAIN IMAGE (tidak perlu diperbesar) -->
+    <img id="xproj-main-img" class="xproj-main-img" alt="Project main image">
+
+    <!-- TITLE -->
+    <h2 id="xproj-modal-title"></h2>
+
+    <!-- DESCRIPTION -->
+    <p id="xproj-modal-desc"></p>
+
+    <!-- THUMBNAIL GRID -->
+    <div class="xproj-thumb-grid">
+      <img id="xpimg1" class="xproj-thumb" onclick="openMediumImg(this.src)" alt="">
+      <img id="xpimg2" class="xproj-thumb" onclick="openMediumImg(this.src)" alt="">
+      <img id="xpimg3" class="xproj-thumb" onclick="openMediumImg(this.src)" alt="">
+      <img id="xpimg4" class="xproj-thumb" onclick="openMediumImg(this.src)" alt="">
+    </div>
+
+    <!-- GITHUB -->
+    <a id="xproj-modal-github" class="xproj-github" target="_blank" rel="noopener">
+        View on GitHub
+    </a>
+
+    <!-- MEDIUM PREVIEW — INSIDE MODAL -->
+    <div id="imgPreviewInside" class="img-preview-inside" aria-hidden="true">
+      <div class="img-preview-inside-box">
+        <button id="imgPreviewInsideClose" class="img-preview-inside-close">&times;</button>
+        <img id="imgPreviewInsideImg" alt="Preview">
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+<!-- CONTACT -->
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+    <h2 class="contact-title">Contact</h2>
+    <p class="contact-sub">Let’s connect and collaborate.</p>
+
+    <div class="contact-social">
+
+        <a href="mailto:yogawahyu454@gmail.com" class="social-card">
+            <div class="social-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+                <span>Email</span>
+                <p>yogawahyu454@gmail.com</p>
+            </div>
+        </a>
+
+        <a href="https://instagram.com/" target="_blank" class="social-card">
+            <div class="social-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div>
+                <span>Instagram</span>
+                <p>@username</p>
+            </div>
+        </a>
+
+        <a href="https://www.tiktok.com/" target="_blank" class="social-card">
+            <div class="social-icon"><i class="fa-brands fa-tiktok"></i></div>
+            <div>
+                <span>TikTok</span>
+                <p>@username</p>
+            </div>
+        </a>
+
+        <a href="https://linkedin.com/" target="_blank" class="social-card">
+            <div class="social-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div>
+                <span>LinkedIn</span>
+                <p>Your Name</p>
+            </div>
+        </a>
+
+        <a href="https://github.com/" target="_blank" class="social-card">
+            <div class="social-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+                <span>GitHub</span>
+                <p>@yourgithub</p>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+
+
+
+<!-- JS -->
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- PAKAI VERSIONING SUPAYA HOSTING TIDAK CACHE -->
+<script src="script.js?v=1.0.1"></script>
+
+
+<!-- MINI IMAGE POPUP -->
+<div id="miniImgPopup" class="mini-img-popup">
+    <img id="miniImgPreview" class="mini-img-box">
+</div>
+
+</body>
+</html>

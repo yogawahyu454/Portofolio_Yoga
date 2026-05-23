@@ -1,0 +1,1518 @@
+body {
+    background: #000;
+    color: white;
+}
+/* HERO GRADIENT MERAH GELAP – HITAM */
+.hero {
+    height: 100vh !important;
+    background: linear-gradient(135deg,
+            #1a0000 0%,
+            #3a0000 30%,
+            #660000 60%,
+            #8b0000 100%) !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+/* Hover efek */
+.project-card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+.skill-box:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.nav-link:hover {
+    color: #b30000 !important;
+    transition: 0.3s;
+}
+/* Menu navbar */
+.nav-hover {
+    color: white !important;
+    position: relative;
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+/* Efek underline merah smooth */
+.nav-hover::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #b30000;
+    transition: 0.3s ease;
+}
+.nav-hover:hover::after {
+    width: 100%;
+}
+/* Efek teks merah */
+.nav-hover:hover {
+    color: #b30000 !important;
+    transition: 0.3s ease;
+}
+/* Efek glow navbar */
+.navbar {
+    background: rgba(0, 0, 0, 0.6) !important;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+    transition: 0.3s ease;
+}
+.navbar.scrolled {
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+}
+/* Hero text kiri */
+.hero-text {
+    margin-left: 50px;
+}
+/* Hi I'm Yoga */
+.hi-text {
+    font-size: 32px;
+    font-weight: 300;
+}
+.name {
+    color: #b30000;
+    font-weight: 700;
+}
+/* Typed text */
+.typed-text {
+    font-size: 50px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.cursor {
+    font-weight: bold;
+    font-size: 50px;
+    color: #b30000;
+    animation: blink 0.7s infinite;
+}
+@keyframes blink {
+    0%,
+    50% {
+        opacity: 1;
+    }
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+/* Subtitle */
+.subtitle {
+    font-size: 20px;
+    margin-top: 10px;
+    opacity: 0.85;
+}
+/* =========================================
+   TOMBOL CV: MODERN TECH BOX
+   ========================================= */
+.btn-cv-box {
+    position: relative;
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 45px;
+    /* FONT & TEXT */
+    color: rgba(255, 255, 255, 0.5);
+    /* Putih redup (nge-blend) */
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    /* Huruf kapital semua biar rapi */
+    letter-spacing: 2px;
+    /* Jarak antar huruf awal */
+    text-decoration: none;
+    /* BENTUK KOTAK & BACKGROUND */
+    background: rgba(255, 255, 255, 0.02);
+    /* Hampir transparan */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    /* Garis tipis samar */
+    border-radius: 4px;
+    /* Kotak dengan sudut sedikit tumpul (modern) */
+    /* TRANSISI HALUS */
+    transition: all 0.4s ease;
+}
+/* --- EFEK SAAT DI-HOVER --- */
+.btn-cv-box:hover {
+    /* Warna Berubah Merah Neon */
+    color: #ff1f1f;
+    border-color: #ff1f1f;
+    background: rgba(50, 0, 0, 0.3);
+    /* Background jadi kemerahan gelap */
+    /* ANIMASI TEKS MELEBAR (Cinematic Effect) */
+    letter-spacing: 5px;
+    /* EFEK GLOW KOTAK */
+    box-shadow:
+        0 0 10px rgba(255, 31, 31, 0.5),
+        /* Glow luar dekat */
+        0 0 30px rgba(255, 31, 31, 0.2),
+        /* Glow luar jauh */
+        inset 0 0 10px rgba(255, 31, 31, 0.1);
+    /* Glow di dalam tombol */
+}
+/* Opsional: Garis kilat kecil di pojok (Tech decoration) */
+.btn-cv-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background: transparent;
+    border-top: 2px solid #ff1f1f;
+    transition: 0.4s;
+}
+.btn-cv-box:hover::before {
+    width: 100%;
+    /* Garis merah jalan di atas tombol */
+}
+/* ====== FOTO KANAN & GLOW ====== */
+.photo-wrap {
+    width: 320px;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 20px;
+}
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    position: relative;
+    z-index: 30;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+    transition: transform 0.35s ease;
+}
+.photo-wrap::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    z-index: 20;
+    filter: blur(18px);
+    opacity: 0.85;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.18) 0%, rgba(179, 0, 0, 0.06) 50%, rgba(0, 0, 0, 0) 60%);
+    pointer-events: none;
+    transform: scale(1.05);
+}
+.profile-photo:hover {
+    transform: translateY(-6px) scale(1.02);
+}
+/* BUBBLE DEFAULT */
+.bubble {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    padding: 6px;
+    transition:
+        filter 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+    pointer-events: auto;
+}
+/* ICON UTAMA */
+.bubble svg {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+/* PER-ICON SCALING KHUSUS */
+.icon-html svg,
+.icon-css svg {
+    transform: scale(1.25);
+}
+.icon-laravel svg {
+    transform: scale(1.35);
+}
+.icon-php svg {
+    transform: scale(1.3);
+}
+.icon-js svg {
+    transform: scale(1.1);
+}
+/* HOVER GLOW */
+.bubble:hover {
+    filter: brightness(1.7) drop-shadow(0 0 8px rgba(255, 0, 0, 0.8));
+    background: rgba(255, 0, 0, 0.15);
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.5),
+        0 0 40px rgba(255, 0, 0, 0.3);
+    transform: scale(1.12);
+}
+/* Container luas */
+.bubbles-container {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: calc(100% + 40px);
+    height: calc(100% + 40px);
+    pointer-events: none;
+    overflow: visible;
+    z-index: 5;
+}
+/* ===== FIX POSISI ICON HTML & CSS ===== */
+/* HTML agak naik → turunkan sedikit */
+.icon-html svg {
+    transform: translateY(4px) scale(1.25);
+}
+/* CSS juga naik → turunkan sedikit */
+.icon-css svg {
+    transform: translateY(4px) scale(1.25);
+}
+/* Laravel aman, PHP aman, JS aman */
+/* =======================================
+   ABOUT SECTION MODERN
+======================================= */
+.about-section {
+    min-height: 100vh;
+    padding: 140px 0 80px;
+    background: linear-gradient(135deg, #1a0000, #3a0000, #660000, #8b0000);
+    display: flex;
+    align-items: center;
+}
+
+.about-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 30px;
+    text-shadow: 0 0 18px rgba(255, 255, 255, 0.3);
+    letter-spacing: 1px;
+}
+
+/* LEFT */
+.about-name {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.about-desc {
+    font-size: 18px;
+    opacity: 0.92;
+    line-height: 1.7;
+    color: #eaeaea;
+    max-width: 95%;
+}
+
+/* =======================================
+   SKILLS MODERN BOX
+======================================= */
+.skills-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+    text-shadow: 0 0 12px rgba(255, 0, 0, 0.4);
+}
+
+/* GRID */
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* MODERN SKILL ITEM */
+.tech-item {
+    padding: 15px 10px;
+    text-align: center;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #ffffff;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+
+    transition: 0.35s ease;
+
+    box-shadow:
+        0 0 15px rgba(0, 0, 0, 0.35),
+        inset 0 0 10px rgba(255, 0, 0, 0.15);
+}
+
+/* HOVER */
+.tech-item:hover {
+    transform: translateY(-8px) scale(1.05);
+    background: rgba(255, 255, 255, 0.18);
+    border-color: #ff2f2f;
+
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.45),
+        inset 0 0 15px rgba(255, 0, 0, 0.35);
+}
+
+/* ===============================
+   CUSTOM COLOR ACCENTS
+=============================== */
+.tech-item.html    { color: #FF784E; }
+.tech-item.css     { color: #4FA3FF; }
+.tech-item.js      { color: #F4D03F; }
+.tech-item.bs      { color: #b28dff; }
+.tech-item.react   { color: #61DAFB; }
+.tech-item.laravel { color: #FF2D20; }
+.tech-item.php     { color: #9BB3FF; }
+
+/* =======================================
+   ANIMASI SAAT MUNCUL (AOS MINI SYSTEM)
+======================================= */
+[aos] {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.7s ease;
+}
+
+.aos-show {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-title {
+        font-size: 40px;
+    }
+    .about-desc {
+        max-width: 100%;
+    }
+}
+
+/* =======================================
+   CERTIFICATIONS SECTION BACKGROUND
+   ======================================= */
+.cert-section {
+    padding: 120px 0 80px;
+    background: linear-gradient(135deg,
+            #1a0000 0%,
+            #3a0000 30%,
+            #660000 60%,
+            #8b0000 100%);
+}
+/* TITLE */
+.cert-title {
+    font-size: 45px;
+    font-weight: 700;
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.25);
+}
+/* CERT CARD */
+.cert-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.5);
+    transition: 0.3s ease;
+}
+.cert-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    border-color: #ff2d2d;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.35);
+}
+.cert-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    cursor: pointer;
+}
+/* =============================
+   MODAL PREVIEW GAMBAR
+   ============================= */
+.cert-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(6px);
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+.cert-modal-content {
+    width: 70%;
+    max-width: 900px;
+    border-radius: 14px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+    animation: zoomIn 0.3s ease;
+}
+@keyframes zoomIn {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+/* MOBILE */
+@media (max-width: 768px) {
+    .cert-modal-content {
+        width: 90%;
+    }
+}
+/* =======================================
+   CERTIFICATIONS FULL SCREEN
+   ======================================= */
+.cert-section-full {
+    height: 100vh;
+    /* Full layar */
+    padding-top: 130px;
+    /* biar ga ketutup navbar */
+    background: linear-gradient(135deg,
+            #1a0000 0%,
+            #3a0000 30%,
+            #660000 60%,
+            #8b0000 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* TITLE */
+.cert-title {
+    font-size: 48px;
+    font-weight: 800;
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.28);
+}
+/* CARD */
+.cert-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.45);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+.cert-card:hover {
+    transform: translateY(-6px) scale(1.05);
+    border-color: #ff2d2d;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+}
+/* IMAGE */
+.cert-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+/* ZOOM EFFECT */
+.cert-img:hover {
+    transform: scale(1.07);
+}
+/* ==========================================
+   MODAL PREVIEW GAMBAR
+   ========================================== */
+.cert-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+.cert-modal-content {
+    width: 70%;
+    max-width: 850px;
+    border-radius: 14px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.35);
+    animation: zoomIn 0.35s ease;
+}
+@keyframes zoomIn {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+/* MOBILE */
+@media (max-width: 768px) {
+    .cert-section-full {
+        height: auto;
+        padding-bottom: 100px;
+    }
+    .cert-modal-content {
+        width: 90%;
+    }
+}
+/* FULL SCREEN PREMIUM */
+.cert-premium-section {
+    height: 100vh;
+    padding-top: 110px;
+    background: linear-gradient(135deg,
+            #1a0000 0%,
+            #3a0000 30%,
+            #660000 60%,
+            #8b0000 100%);
+}
+/* SLIDER WRAPPER */
+.cert-slider {
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+    height: 350px;
+    border-radius: 18px;
+    overflow: hidden;
+    backdrop-filter: blur(6px);
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.25);
+}
+/* SLIDE IMAGE */
+.cert-slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: fadeSlide 0.6s ease;
+}
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+/* NAV BUTTONS */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.45);
+    border: none;
+    color: white;
+    font-size: 36px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+    backdrop-filter: blur(4px);
+}
+.nav-btn:hover {
+    background: rgba(255, 0, 0, 0.6);
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+}
+.nav-btn.left {
+    left: 10px;
+}
+.nav-btn.right {
+    right: 10px;
+}
+/* RIGHT TEXT */
+.cert-premium-title {
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    margin-bottom: 20px;
+}
+.cert-item-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffb3b3;
+}
+.cert-item-desc {
+    font-size: 17px;
+    opacity: 0.9;
+    margin-top: 10px;
+    line-height: 1.7;
+}
+/* ===========================
+   ANIMASI SLIDER PREMIUM
+   =========================== */
+.cert-slide-img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 16px;
+    transition: opacity 0.45s ease, transform 0.45s ease, filter 0.45s ease;
+    opacity: 1;
+}
+/* Saat keluar */
+.cert-slide-img.fade-out {
+    opacity: 0;
+    transform: scale(1.05);
+    /* sedikit membesar saat hilang */
+    filter: blur(6px);
+}
+/* Saat masuk */
+.cert-slide-img.fade-in {
+    opacity: 0;
+    transform: scale(0.95);
+    /* kecil dulu */
+    filter: blur(4px);
+}
+.cert-slide-img.fade-in.show {
+    opacity: 1;
+    transform: scale(1);
+    /* kembali normal */
+    filter: blur(0);
+}
+/* ==================================== */
+/* 1. STYLING GAMBAR DASAR */
+/* ==================================== */
+.cert-slide-img {
+    /* Pastikan gambar mengisi kontainer dan memiliki transisi dasar */
+    width: 100%;
+    height: auto;
+    display: block;
+    opacity: 1;
+    /* Default opacity */
+    transition: opacity 0.35s ease-in-out;
+    /* Durasi dan tipe transisi */
+}
+/* ==================================== */
+/* 2. CLASS ANIMASI (Fade Effect) */
+/* ==================================== */
+/* Status saat gambar menghilang (Step 1: fade out) */
+.cert-slide-img.fade-out {
+    opacity: 0;
+    /* Durasi harus cocok dengan setTimeout(350ms) di JS Anda */
+    transition: opacity 0.35s ease-out;
+}
+/* Status saat gambar baru masuk (Step 3: fade in) */
+.cert-slide-img.fade-in {
+    opacity: 0;
+}
+/* Status setelah gambar baru masuk dan siap ditampilkan */
+.cert-slide-img.show {
+    opacity: 1;
+    /* Durasi harus cocok dengan setTimeout(500ms) di JS Anda */
+    transition: opacity 0.5s ease-in;
+}
+.stack-carousel {
+    width: 600px;
+    height: 350px;
+    position: relative;
+    perspective: 1500px;
+}
+.stack-card {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+    transition: transform .45s ease, opacity .45s ease;
+}
+.stack-card.layer-0 {
+    transform: translateX(0) rotate(0deg) scale(1);
+    z-index: 30;
+}
+.stack-card.layer-1 {
+    transform: translateX(40px) rotate(4deg) scale(.92);
+    opacity: .85;
+    z-index: 20;
+}
+.stack-card.layer-2 {
+    transform: translateX(70px) rotate(7deg) scale(.84);
+    opacity: .65;
+    z-index: 10;
+}
+.stack-card.swipe-left {
+    transform: translateX(-500px) rotate(-18deg);
+    opacity: 0;
+}
+.stack-card.swipe-right {
+    transform: translateX(500px) rotate(18deg);
+    opacity: 0;
+}
+.cert-premium-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    z-index: 10;
+    color: #fff;
+}
+/* supaya row tidak nabrak title */
+#certification .row {
+    padding-top: 80px;
+}
+/* Geser carousel & teks sedikit lebih naik */
+.cert-premium-section .col-md-7,
+.cert-premium-section .col-md-5 {
+    margin-top: -20px;
+    /* naikkan semua elemen */
+}
+/* Jika masih kurang naik, kamu ubah -20px jadi -30 atau -40 */
+/* ===== CERTIFICATION FIX SPACING ===== */
+/* Naikkan seluruh section sedikit */
+.cert-premium-section .row {
+    padding-top: 50px !important;
+    /* sebelumnya 80px → kita naikkan */
+}
+/* ---- LEFT (STACK CAROUSEL) ---- */
+.cert-premium-section .col-md-7 {
+    margin-top: -20px;
+    /* naikkan gambar */
+    padding-right: 25px;
+    /* beri jarak agar tidak terlalu dekat dengan teks */
+}
+/* ---- RIGHT (TITLE & DESC) ---- */
+.cert-premium-section .col-md-5 {
+    margin-top: -10px;
+    /* naik sedikit */
+    padding-left: 25px;
+    /* jarak aman dari gambar */
+}
+/* Jarak antara title dan deskripsi */
+.cert-item-title {
+    margin-bottom: 12px;
+}
+.cert-item-desc {
+    line-height: 1.6;
+}
+/* RESPONSIVE FIX HP */
+@media (max-width: 768px) {
+    .cert-premium-section .row {
+        padding-top: 30px !important;
+    }
+    .cert-premium-section .col-md-7,
+    .cert-premium-section .col-md-5 {
+        margin-top: 0 !important;
+        padding: 0 !important;
+    }
+    /* jarak di HP agar rapi */
+    #stackCarousel {
+        margin-bottom: 25px;
+    }
+    .cert-item-title {
+        text-align: center;
+    }
+    .cert-item-desc {
+        text-align: center;
+    }
+}
+/* ===========================================
+   ⚡ EXTRA SMOOTH & SLOW SWIPE TRANSITION
+   =========================================== */
+.stack-card {
+    transition:
+        transform 0.9s cubic-bezier(.19, 1, .22, 1),
+        opacity 0.9s cubic-bezier(.19, 1, .22, 1),
+        filter 0.9s ease;
+}
+/* Depth layers */
+.stack-card.layer-1 {
+    opacity: .85;
+    transform: translateX(34px) rotate(2.5deg) scale(.94);
+}
+.stack-card.layer-2 {
+    opacity: .55;
+    transform: translateX(70px) rotate(5deg) scale(.86);
+}
+/* Swipe Out – slow cinematic */
+.stack-card.swipe-left {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateX(-500px) rotate(-10deg) scale(.90);
+}
+.stack-card.swipe-right {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateX(500px) rotate(10deg) scale(.90);
+}
+/* Gambar baru slow zoom + fade */
+.stack-card.layer-0.appear {
+    animation: cardEnter 0.9s cubic-bezier(.19, 1, .22, 1);
+}
+@keyframes cardEnter {
+    from {
+        opacity: 0;
+        transform: scale(.90) translateY(10px);
+        filter: blur(6px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+        filter: blur(0);
+    }
+}
+/* Letter by letter text reveal */
+@keyframes blinkCursor {
+    from {
+        opacity: 0.3;
+    }
+    to {
+        opacity: 1;
+    }
+}
+/* 🔥 Red Neon Swipe Hint */
+.swipe-hint {
+    color: #ff3b3b;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 18px;
+    font-weight: 600;
+    text-shadow:
+        0 0 6px rgba(255, 60, 60, 0.9),
+        0 0 12px rgba(255, 40, 40, 0.7),
+        0 0 18px rgba(255, 0, 0, 0.5);
+    user-select: none;
+    animation: neonPulse 2.2s infinite ease-in-out;
+}
+/* 🔥 Smooth Neon Breathing Animation */
+@keyframes neonPulse {
+    0% {
+        opacity: 0.55;
+        text-shadow:
+            0 0 4px rgba(255, 50, 50, 0.7),
+            0 0 10px rgba(255, 0, 0, 0.5);
+    }
+    50% {
+        opacity: 1;
+        text-shadow:
+            0 0 10px rgba(255, 70, 70, 1),
+            0 0 20px rgba(255, 0, 0, 0.9),
+            0 0 30px rgba(255, 0, 0, 0.7);
+    }
+    100% {
+        opacity: 0.55;
+        text-shadow:
+            0 0 4px rgba(255, 50, 50, 0.7),
+            0 0 10px rgba(255, 0, 0, 0.5);
+    }
+}
+/* Hover → lebih terang */
+.swipe-hint:hover {
+    color: #ff4d4d;
+    text-shadow:
+        0 0 12px rgba(255, 80, 80, 1),
+        0 0 25px rgba(255, 0, 0, 1),
+        0 0 35px rgba(255, 0, 0, 0.9);
+    cursor: default;
+}
+
+/* ===========================
+   PROJECT SECTION
+=========================== */
+.xproj-section {
+    height: 100vh;
+    background: linear-gradient(135deg, #1a0000, #3a0000, #660000, #8b0000);
+    padding-top: 130px;
+    overflow: hidden;
+    position: relative;
+}
+
+.xproj-title {
+    text-align: center;
+    font-size: 50px;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 0 0 15px rgba(255,0,0,0.7);
+    margin-bottom: 40px;
+}
+
+/* REAL INFINITE LOOP */
+.xproj-slider {
+    margin-top: 100px; /* kamu bisa ubah jadi 50px, 60px, 80px sesuai selera */
+}
+
+.xproj-track {
+    display: flex;
+    gap: 35px;
+    width: max-content;
+    animation: xproj-loop 18s linear infinite;
+}
+
+/* PAUSE ANIMATION SAAT HOVER */
+.xproj-track:hover {
+    animation-play-state: paused;
+}
+
+
+@keyframes xproj-loop {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+
+/* =======================================================
+   PROJECT CARD — FINAL CLEAN VERSION (NO DUPLICATES)
+======================================================= */
+
+.xproj-card {
+    width: 290px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(8px);
+    transition: 0.35s;
+}
+
+.xproj-card:hover {
+    transform: translateY(-12px) scale(1.06);
+    border-color: #ff3b3b;
+    box-shadow: 0 0 25px rgba(255,40,40,0.5);
+}
+
+.xproj-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.xproj-name {
+    margin-top: 12px;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* MINI DESCRIPTION — card */
+.xproj-shortdesc {
+    font-size: 13px;
+    color: #e6dede;
+    opacity: 0.92;
+    margin: 8px 0 12px;
+    line-height: 1.4;
+
+    /* FIXED HEIGHT → semua card sama tingginya */
+    height: 40px;        
+    overflow: hidden;
+}
+
+
+/* optional: slightly smaller on mobile */
+@media (max-width: 600px) {
+  .xproj-shortdesc { font-size: 12px; }
+}
+
+
+.xproj-btn {
+    margin-top: 14px;
+    padding: 10px 26px;
+    background: linear-gradient(120deg, #ff1a1a, #b30000);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.35s ease;
+    box-shadow:
+        0 6px 14px rgba(255,0,0,0.35),
+        inset 0 0 12px rgba(255,150,150,0.2);
+}
+
+.xproj-btn:hover {
+    transform: translateY(-4px) scale(1.06);
+    box-shadow:
+        0 10px 22px rgba(255,0,0,0.4),
+        inset 0 0 18px rgba(255,140,140,0.3);
+}
+
+.xproj-btn:active {
+    transform: scale(0.96);
+    box-shadow: inset 0 0 14px rgba(0,0,0,0.6);
+}
+
+
+/* =======================================================
+   MODAL — FINAL PREMIUM VERSION (NO DUPLICATES)
+======================================================= */
+
+.xproj-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(9px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 999999;
+}
+
+.xproj-modal-content {
+    background: radial-gradient(circle at top, rgba(40,0,0,0.9), rgba(10,0,0,0.9));
+    border-radius: 22px;
+    padding: 35px;
+    width: 470px;
+    text-align: center;
+    position: relative;
+    border: 1px solid rgba(255,30,30,0.28);
+    box-shadow: 
+        0 0 35px rgba(255,0,0,0.35),
+        inset 0 0 24px rgba(255,0,0,0.15);
+    animation: modalPop 0.35s ease;
+}
+
+@keyframes modalPop {
+    0% { transform: scale(0.92); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.xproj-close {
+    position: absolute;
+    right: 15px;
+    top: 8px;
+    font-size: 32px;
+    cursor: pointer;
+    color: white;
+    transition: 0.25s ease;
+}
+.xproj-close:hover {
+    color: #ff4040;
+    text-shadow: 0 0 15px rgba(255,0,0,0.8);
+}
+
+/* GAMBAR DI MODAL — tidak diubah ukurannya, hanya modernisasi */
+.xproj-modal-img {
+    width: 80%;
+    max-width: 280px;
+    height: auto;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,50,50,0.35);
+    box-shadow: 
+        0 0 25px rgba(255,0,0,0.28),
+        0 0 8px rgba(255,0,0,0.25);
+    padding: 10px;
+    background: rgba(0,0,0,0.25);
+}
+
+/* TITLE */
+#xproj-modal-title {
+    font-weight: 800;
+    color: #fff;
+    font-size: 28px;
+    margin-top: 18px;
+    text-shadow: 0 0 12px rgba(255,50,50,0.45);
+}
+
+/* DESKRIPSI */
+#xproj-modal-desc {
+    color: #e6e6e6;
+    font-size: 16px;
+    margin-top: 10px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+/* TOMBOL GITHUB */
+.xproj-modal-btn {
+    background: linear-gradient(135deg, #ff2121, #b30000);
+    padding: 12px 26px;
+    border-radius: 14px;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 22px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(255,0,0,0.4);
+}
+
+.xproj-modal-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 
+        0 0 20px rgba(255,0,0,0.7),
+        0 0 40px rgba(255,40,40,0.4);
+}
+
+
+
+.xproj-github {
+    display: inline-block;
+    padding: 12px 26px;
+    background: linear-gradient(135deg, #7a0000, #b30000, #ff1f1f);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.35s ease;
+    box-shadow: 0 0 12px rgba(255,0,0,0.4);
+}
+
+/* Hover: glow lebih terang + sedikit membesar */
+.xproj-github:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(255,0,0,0.8);
+}
+
+/* SHINE EFFECT (garis cahaya dari kiri ke kanan) */
+.xproj-github::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.4) 50%,
+        transparent 100%
+    );
+    transform: skewX(-25deg);
+    transition: 0.6s;
+}
+
+/* =======================================================
+   THUMBNAILS (4 GAMBAR DI BAWAH)
+======================================================= */
+.xproj-thumb-grid {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.xproj-thumb {
+    width: 100%;
+    height: 64px;
+    border-radius: 8px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: 0.2s ease;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(0,0,0,0.2);
+}
+
+.xproj-thumb:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(255,0,0,0.45);
+    border-color: #ff3b3b;
+}
+
+/* =======================================================
+   MAIN PREVIEW IMAGE DALAM MODAL
+======================================================= */
+.xproj-main-img {
+    width: 78%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+    margin: 10px auto 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,50,50,0.28);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.55), 0 0 14px rgba(255,0,0,0.15) inset;
+    transition: 0.25s ease;
+}
+
+/* =======================================================
+   MEDIUM POPUP IMAGE (KETIKA KLIK 4 THUMBNAIL)
+======================================================= */
+.mini-img-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(4px);
+    justify-content: center;
+    align-items: center;
+    z-index: 20000000; /* highest */
+}
+
+.mini-img-box {
+    width: 70%;
+    max-width: 520px;
+    border-radius: 14px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.45);
+    animation: miniZoom 0.25s ease;
+}
+
+@keyframes miniZoom {
+    from { opacity: 0; transform: scale(.75); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+/* =======================================================
+   GITHUB BUTTON — RED GLOW
+======================================================= */
+.xproj-github {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 22px;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff2d2d, #b30000);
+    box-shadow: 0 6px 20px rgba(255,0,0,0.4);
+    position: relative;
+    overflow: hidden;
+    transition: 0.25s ease;
+}
+
+.xproj-github:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 10px 35px rgba(255,0,0,0.6);
+}
+
+.xproj-github::after {
+    content: "";
+    position: absolute;
+    top: -120%;
+    left: -40%;
+    width: 40%;
+    height: 250%;
+    background: rgba(255,255,255,0.22);
+    transform: rotate(25deg);
+    transition: 0.6s ease;
+    opacity: 0;
+}
+
+.xproj-github:hover::after {
+    left: 120%;
+    opacity: 1;
+}
+
+/* =========================
+   MINI IMAGE POPUP (sedang)
+========================= */
+.mini-img-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(4px);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000000; /* lebih tinggi dari modal */
+}
+
+.mini-img-box {
+    width: 70%;
+    max-width: 520px;
+    border-radius: 14px;
+    box-shadow: 0 0 28px rgba(255,0,0,0.45);
+    animation: zoomMini .25s ease;
+}
+
+@keyframes zoomMini {
+    from { opacity: 0; transform: scale(.75); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+
+/* =========================
+   INSIDE-MODAL MEDIUM PREVIEW
+   tampil di atas isi modal, tetap di dalam modal-content
+   ========================= */
+.img-preview-inside {
+  display: none;
+  position: absolute; /* relative ke .xproj-modal-content */
+  inset: 0;           /* isi penuh area modal-content */
+  background: rgba(0,0,0,0.65);
+  backdrop-filter: blur(4px);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;      /* lebih tinggi dari konten modal-content */
+  padding: 18px;
+  border-radius: 14px;
+}
+
+.img-preview-inside-box {
+  width: 80%;
+  max-width: 560px;
+  background: linear-gradient(180deg, rgba(20,0,0,0.95), rgba(10,0,0,0.96));
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-preview-inside-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  max-height: 70vh;
+  object-fit: contain;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.6);
+}
+
+/* close small button */
+.img-preview-inside-close {
+  position: absolute;
+  right: 10px;
+  top: 6px;
+  background: transparent;
+  border: none;
+  color: #ff2d2d; /* MERAH TERANG */
+  font-size: 26px;
+  cursor: pointer;
+  padding: 6px 10px;
+  line-height: 1;
+  border-radius: 6px;
+  transition: 0.15s;
+
+  /* GLOW efek supaya terlihat di background cerah/gelap */
+  text-shadow:
+    0 0 6px rgba(255, 50, 50, 0.9),
+    0 0 12px rgba(255, 0, 0, 0.7),
+    0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+.img-preview-inside-close:hover {
+  color: #ff4e4e; /* lebih terang saat hover */
+  transform: scale(1.15);
+
+  text-shadow:
+    0 0 10px rgba(255, 80, 80, 1),
+    0 0 18px rgba(255, 0, 0, 0.9),
+    0 0 30px rgba(255, 0, 0, 0.9);
+}
+
+/* ==========================================
+   CONTACT SECTION — FORCE OVERRIDE FIX
+========================================== */
+
+#contact.contact-section {
+    padding: 100px 0 !important;
+    width: 100% !important;
+    background: linear-gradient(135deg, #0e0e0e, #151515, #0c0c0c) !important;
+    color: #fff !important;
+    text-align: center !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+/* Bubbles effect */
+#contact.contact-section::before,
+#contact.contact-section::after {
+    content: "" !important;
+    position: absolute !important;
+    width: 280px !important;
+    height: 280px !important;
+    border-radius: 50% !important;
+    background: rgba(255, 0, 0, 0.09) !important;
+    filter: blur(80px) !important;
+    animation: contactBubble 8s infinite ease-in-out !important;
+}
+
+#contact.contact-section::before {
+    top: -100px !important;
+    left: -60px !important;
+}
+
+#contact.contact-section::after {
+    bottom: -100px !important;
+    right: -60px !important;
+    animation-delay: 2.5s !important;
+}
+
+@keyframes contactBubble {
+    0% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(40px) scale(1.12); }
+    100% { transform: translateY(0) scale(1); }
+}
+
+/* Title + subtitle */
+.contact-title {
+    font-size: 42px !important;
+    font-weight: 800 !important;
+    margin-bottom: 10px !important;
+}
+
+.contact-sub {
+    font-size: 18px !important;
+    opacity: 0.75 !important;
+    margin-bottom: 50px !important;
+}
+
+/* Card container */
+.contact-social {
+    max-width: 1000px !important;
+    margin: auto !important;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+    gap: 26px !important;
+}
+
+/* Social Card */
+.social-card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 18px !important;
+    padding: 22px 26px !important;
+    border-radius: 18px !important;
+    text-decoration: none !important;
+    color: #fff !important;
+
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 60, 60, 0.2) !important;
+
+    transition: 0.28s ease !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.social-card:hover {
+    transform: translateY(-7px) !important;
+    border-color: #ff2a2a !important;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.35) !important;
+}
+
+/* ICON */
+.social-icon {
+    width: 58px !important;
+    height: 58px !important;
+    border-radius: 50% !important;
+
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    font-size: 28px !important;
+
+    background: rgba(255, 0, 0, 0.18) !important;
+    border: 1px solid rgba(255, 50, 50, 0.4) !important;
+    box-shadow:
+        inset 0 0 18px rgba(255,0,0,0.25),
+        0 0 12px rgba(255,0,0,0.25) !important;
+
+    transition: 0.25s ease !important;
+}
+
+.social-icon:hover {
+    transform: scale(1.15) !important;
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.55),
+        0 0 35px rgba(255, 0, 0, 0.38),
+        inset 0 0 15px rgba(255,0,0,0.7) !important;
+}
+
+.social-card div span {
+    font-size: 17px !important;
+    font-weight: 700 !important;
+}
+
+.social-card div p {
+    font-size: 14px !important;
+    opacity: 0.75 !important;
+    margin-top: 2px !important;
+}
